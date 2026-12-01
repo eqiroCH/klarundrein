@@ -35,7 +35,7 @@ export default function AreaBand({ service }: { service?: string }) {
                   {a}
                 </li>
               ))}
-              <li className="rounded-full bg-brand-500 px-4 py-2 text-[0.95rem] font-medium text-white">ganzer Kanton Zürich</li>
+              <li className="rounded-full bg-brand-600 px-4 py-2 text-[0.95rem] font-medium text-white">ganzer Kanton Zürich</li>
             </ul>
           </div>
         </Reveal>

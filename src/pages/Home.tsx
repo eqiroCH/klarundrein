@@ -106,7 +106,7 @@ export default function Home() {
             <Sparkle className="absolute -top-1 right-0 size-5 text-brand-500" />
             <img
               src="/images/ueber-uns-portrait.webp"
-              srcSet="/images/ueber-uns-portrait-sm.webp 600w, /images/ueber-uns-portrait.webp 1000w"
+              srcSet="/images/ueber-uns-portrait-sm.webp 600w, /images/ueber-uns-portrait-md.webp 800w, /images/ueber-uns-portrait.webp 1000w"
               sizes="(min-width: 1024px) 420px, 90vw"
               alt="Reinigungskraft wischt den Boden eines Eingangsbereichs"
               width={1000}
@@ -122,12 +122,12 @@ export default function Home() {
                 <p className="text-sm text-ink-500">in Adliswil, Kanton Zürich</p>
               </div>
             </div>
-            <div className="absolute top-8 right-3 flex items-center gap-2.5 rounded-2xl bg-brand-500 px-4 py-3 text-white shadow-[0_20px_40px_-18px_rgb(0_137_204/0.9)] sm:-right-6">
+            <div className="absolute top-8 right-3 flex items-center gap-2.5 rounded-2xl bg-brand-600 px-4 py-3 text-white shadow-[0_20px_40px_-18px_rgb(0_119_182/0.9)] sm:-right-6">
               <ShieldCheck className="size-6" aria-hidden />
               <span className="text-sm leading-tight font-semibold">
                 Abnahmegarantie
                 <br />
-                <span className="font-normal text-white/85">auf Wunsch</span>
+                <span className="font-normal text-white">auf Wunsch</span>
               </span>
             </div>
           </Reveal>
@@ -220,12 +220,12 @@ export default function Home() {
             <Reveal as="li" delay={300} className="sm:col-span-2 lg:col-span-1">
               <Link
                 to="/#kontakt"
-                className="group relative isolate flex h-full min-h-[18rem] flex-col overflow-hidden rounded-3xl bg-brand-500 p-6 transition-colors hover:bg-brand-600 sm:p-7"
+                className="group relative isolate flex h-full min-h-[18rem] flex-col overflow-hidden rounded-3xl bg-brand-600 p-6 transition-colors hover:bg-brand-700 sm:p-7"
               >
                 <Sparkle className="absolute -right-6 -bottom-6 -z-10 size-48 text-white/10 transition-transform duration-700 group-hover:rotate-45" />
                 <Sparkle className="size-9" />
                 <h3 className="mt-auto text-xl font-semibold sm:text-2xl">Individuelle Anfragen</h3>
-                <p className="mt-2 leading-relaxed text-white/85">
+                <p className="mt-2 leading-relaxed text-white">
                   Für spezielle Reinigungswünsche oder individuelle Anforderungen stehen wir Ihnen gerne zur Verfügung.
                 </p>
                 <span className="mt-5 inline-flex items-center gap-1.5 font-medium">

@@ -39,7 +39,7 @@ export default function Einblicke() {
             <figure className="relative grid aspect-square h-full grid-rows-2 gap-1.5 overflow-hidden rounded-3xl bg-navy-950 lg:aspect-auto">
               {[
                 { src: 'einsatz-lichtschacht-vorher', label: 'Vorher', alt: 'Lichtschacht vor der Reinigung mit Moos, Algen und Laub', tone: 'bg-white text-navy-950' },
-                { src: 'einsatz-lichtschacht-nachher', label: 'Nachher', alt: 'Derselbe Lichtschacht nach der Reinigung durch Klar und Rein', tone: 'bg-brand-500 text-white' },
+                { src: 'einsatz-lichtschacht-nachher', label: 'Nachher', alt: 'Derselbe Lichtschacht nach der Reinigung durch Klar und Rein', tone: 'bg-brand-600 text-white' },
               ].map((p) => (
                 <div key={p.src} className="relative min-h-0">
                   <img
@@ -80,12 +80,12 @@ export default function Einblicke() {
               href={company.instagram}
               target="_blank"
               rel="noopener"
-              className="group relative isolate flex aspect-[4/5] flex-col overflow-hidden rounded-3xl bg-brand-500 p-4 text-white transition-colors hover:bg-brand-600 sm:p-6"
+              className="group relative isolate flex aspect-[4/5] flex-col overflow-hidden rounded-3xl bg-brand-600 p-4 text-white transition-colors hover:bg-brand-700 sm:p-6"
             >
               <Instagram className="absolute -right-8 -bottom-8 -z-10 size-44 text-white/10 transition-transform duration-700 group-hover:-rotate-12" />
               <Instagram className="size-8" />
               <span className="mt-auto text-base leading-snug font-semibold min-[400px]:text-lg sm:text-xl">Mehr Einblicke auf Instagram</span>
-              <span className="mt-1.5 inline-flex items-center gap-1 text-sm text-white/85">
+              <span className="mt-1.5 inline-flex items-center gap-1 text-sm text-white">
                 <span className="sm:hidden">Zum Profil</span>
                 <span className="hidden sm:inline">@klar.und.rein.gmbh</span>
                 <ArrowUpRight className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden />

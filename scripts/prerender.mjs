@@ -1,6 +1,6 @@
 // Rendert alle Seiten nach dem Build zu statischem HTML (SEO + schneller erster Inhalt) und schreibt sitemap.xml.
 // Erwartet: dist/ (Client-Build) und dist-server/entry-server.js (SSR-Build). Aufruf: npm run build
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 
@@ -8,7 +8,12 @@ const dist = path.resolve('dist')
 const serverEntry = path.resolve('dist-server/entry-server.js')
 const { render, pages, siteUrl } = await import(pathToFileURL(serverEntry).href)
 
-const template = await readFile(path.join(dist, 'index.html'), 'utf8')
+// Die zwei wichtigsten Poppins-Schnitte (Text 400, Überschriften 600) vorladen, damit beim Laden nichts springt
+const fontFiles = (await readdir(path.join(dist, 'assets'))).filter((f) => /^poppins-latin-(400|600)-normal-.*\.woff2$/.test(f))
+const preloads = fontFiles
+  .map((f) => `<link rel="preload" href="/assets/${f}" as="font" type="font/woff2" crossorigin />`)
+  .join('\n    ')
+const template = (await readFile(path.join(dist, 'index.html'), 'utf8')).replace('</title>', `</title>\n    ${preloads}`)
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 

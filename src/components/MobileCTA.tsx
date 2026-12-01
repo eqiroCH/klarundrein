@@ -18,7 +18,7 @@ export default function MobileCTA() {
             <MessageCircle className="size-4 text-brand-300" aria-hidden /> WhatsApp
           </a>
         )}
-        <Link to={offerTo} className={`${item} flex-[1.15] bg-brand-500 active:bg-brand-600`}>
+        <Link to={offerTo} className={`${item} flex-[1.15] bg-brand-600 active:bg-brand-700`}>
           Offerte
         </Link>
       </div>

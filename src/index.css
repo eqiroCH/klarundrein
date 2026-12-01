@@ -4,9 +4,19 @@
 @import '@fontsource/poppins/latin-600.css';
 @import '@fontsource/poppins/latin-700.css';
 
+/* Ersatzschrift mit Poppins-Massen: verhindert, dass Text beim Laden der Webschrift springt (CLS) */
+@font-face {
+  font-family: 'Poppins Fallback';
+  src: local('Arial'), local('Helvetica Neue'), local('Helvetica');
+  ascent-override: 93.62%;
+  descent-override: 31.21%;
+  line-gap-override: 8.92%;
+  size-adjust: 112.16%;
+}
+
 /* Farben & Schrift aus der bisherigen klarundrein.ch (Poppins, Navy, Logo-Blau) */
 @theme {
-  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Poppins', 'Poppins Fallback', ui-sans-serif, system-ui, sans-serif;
 
   --color-ink: #16202c;
   --color-ink-700: #3b4552;
@@ -103,7 +113,7 @@
     @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-[0.95rem] font-medium whitespace-nowrap transition-all duration-200 active:scale-[0.98];
   }
   .btn-brand {
-    @apply bg-brand-500 text-white shadow-[0_12px_30px_-12px_rgb(0_137_204/0.8)] hover:bg-brand-600;
+    @apply bg-brand-600 text-white shadow-[0_12px_30px_-12px_rgb(0_119_182/0.75)] hover:bg-brand-700;
   }
   .btn-navy {
     @apply bg-navy-900 text-white hover:bg-brand-700;

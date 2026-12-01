@@ -228,7 +228,7 @@ export default function Header() {
               >
                 <img src={`/images/${featured.image}.webp`} alt="" width={800} height={600} loading="lazy" className="absolute inset-0 -z-20 size-full object-cover transition-transform duration-700 group-hover:scale-105" />
                 <span aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-navy-950/95 via-navy-950/50 to-transparent" />
-                <span className="mb-auto inline-flex w-fit items-center gap-1.5 rounded-full bg-brand-500 px-3 py-1 text-xs font-semibold">
+                <span className="mb-auto inline-flex w-fit items-center gap-1.5 rounded-full bg-brand-600 px-3 py-1 text-xs font-semibold">
                   <ShieldCheck className="size-3.5" aria-hidden /> Abnahmegarantie auf Wunsch
                 </span>
                 <span className="text-xl font-semibold">Umzugsreinigung ohne Stress</span>
@@ -282,7 +282,7 @@ export default function Header() {
                 </li>
               ))}
               <li className="animate-fade-up min-[360px]:col-span-2" style={{ animationDelay: '650ms' }}>
-                <Link to="/#kontakt" onClick={() => setOpen(false)} className="flex items-center gap-3 rounded-2xl bg-brand-500 p-3">
+                <Link to="/#kontakt" onClick={() => setOpen(false)} className="flex items-center gap-3 rounded-2xl bg-brand-600 p-3">
                   <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-white/15">
                     <Sparkle className="size-5" />
                   </span>

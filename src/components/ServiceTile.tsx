@@ -50,7 +50,7 @@ export default function ServiceTile({
         <ArrowUpRight className="size-5" />
       </span>
       {badge && (
-        <span className="absolute top-5 left-5 rounded-full bg-brand-500 px-3.5 py-1.5 text-xs font-semibold tracking-wide">
+        <span className="absolute top-5 left-5 rounded-full bg-brand-600 px-3.5 py-1.5 text-xs font-semibold tracking-wide">
           {badge}
         </span>
       )}

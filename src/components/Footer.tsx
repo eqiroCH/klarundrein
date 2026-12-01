@@ -16,17 +16,17 @@ const nav = [
 export default function Footer() {
   const { pathname } = useLocation()
   const offerTo = /impressum|datenschutz/.test(pathname) ? '/#kontakt' : `${pathname}#kontakt`
-  const heading = 'text-sm font-semibold tracking-[0.14em] text-white/60 uppercase'
+  const heading = 'text-sm font-semibold tracking-[0.14em] text-white/75 uppercase'
 
   return (
-    <footer className="relative isolate overflow-hidden bg-brand-600 pt-14 pb-28 text-white sm:pt-20 md:pb-10">
+    <footer className="relative isolate overflow-hidden bg-brand-700 pt-14 pb-28 text-white sm:pt-20 md:pb-10">
       <Sparkle className="absolute -top-24 -right-24 -z-10 size-[26rem] text-white/[0.06]" />
       <div className="container-x">
         {/* Abschluss-CTA */}
         <div className="flex flex-col gap-6 rounded-[2rem] bg-white/10 p-7 ring-1 ring-white/15 sm:p-10 lg:flex-row lg:items-center lg:justify-between">
           <div>
             <p className="text-2xl leading-tight font-semibold text-balance sm:text-3xl">Sauberkeit, auf die Sie sich verlassen können.</p>
-            <p className="mt-2 text-white/80">Kostenlose Offerte – telefonisch, per WhatsApp oder online.</p>
+            <p className="mt-2 text-white/90">Kostenlose Offerte – telefonisch, per WhatsApp oder online.</p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row">
             <Link to={offerTo} className="btn btn-light">
@@ -102,7 +102,7 @@ export default function Footer() {
                 <span>
                   {company.hours.short}
                   <br />
-                  <span className="text-white/70">Sa & So geschlossen</span>
+                  <span className="text-white/80">Sa & So geschlossen</span>
                 </span>
               </p>
             </address>

@@ -12,6 +12,7 @@ const square = (size, pad) =>
     .resize(size - pad * 2, size - pad * 2, { fit: 'contain', background: white })
     .extend({ top: pad, bottom: pad, left: pad, right: pad, background: white })
 await square(256, 10).webp({ quality: 90 }).toFile('public/logo-256.webp')
+await square(160, 6).webp({ quality: 90 }).toFile('public/logo-160.webp') // für Logo-Kacheln bis 80 px (2x)
 await square(512, 24).png().toFile('public/logo-512.png')
 
 // Favicon: nur das Haus-Signet (ohne Schriftzug)

@@ -96,7 +96,7 @@ export const services: Service[] = [
     short: 'Für eine ordentliche und problemlose Wohnungsübergabe. Sorgfältige Reinigung – auf Wunsch mit Abnahmegarantie.',
     image: 'umzug',
     imageAlt: 'Küche nach der Umzugsreinigung durch Klar und Rein – Schränke, Abdeckung und Spülbecken sauber',
-    metaTitle: 'Umzugsreinigung Adliswil – Abnahmegarantie auf Wunsch | Klar und Rein',
+    metaTitle: 'Umzugsreinigung Adliswil – Abnahmegarantie auf Wunsch',
     metaDescription:
       'Umzugs- und Endreinigung in Adliswil, Langnau, Kilchberg, Thalwil und Zürich – gründlich, auf Wunsch mit Abnahmegarantie. Jetzt kostenlose Offerte anfragen.',
     h1: 'Umzugsreinigung in Adliswil – Abnahmegarantie auf Wunsch',
@@ -144,7 +144,7 @@ export const services: Service[] = [
     short: 'Ob regelmässig oder nach Bedarf. Wir reinigen Ihre Wohnung gründlich und sorgfältig, damit Sie sich wohlfühlen können.',
     image: 'wohnung',
     imageAlt: 'Reinigungskraft wischt den Boden einer hellen Wohnung',
-    metaTitle: 'Wohnungsreinigung Adliswil – regelmässig oder einmalig | Klar und Rein',
+    metaTitle: 'Wohnungsreinigung Adliswil – gründlich | Klar und Rein',
     metaDescription:
       'Wohnungsreinigung und Tiefenreinigung in Adliswil und Umgebung. Regelmässig oder einmalig, gründlich und zuverlässig. Kostenlose Offerte anfragen.',
     h1: 'Wohnungsreinigung in Adliswil',
@@ -186,7 +186,7 @@ export const services: Service[] = [
     short: 'Wir sorgen für saubere Büroräume und passen uns Ihren Terminwünschen an.',
     image: 'buero',
     imageAlt: 'Sauberes Sitzungszimmer mit Holztisch und Bürostühlen',
-    metaTitle: 'Büroreinigung Adliswil – Unterhaltsreinigung für Firmen | Klar und Rein',
+    metaTitle: 'Büroreinigung Adliswil – für Firmen & Praxen | Klar und Rein',
     metaDescription:
       'Büroreinigung und Unterhaltsreinigung für Büros, Praxen und Geschäftsräume in Adliswil und Umgebung. Flexibel, auch ausserhalb der Bürozeiten.',
     h1: 'Büroreinigung in Adliswil',
@@ -228,7 +228,7 @@ export const services: Service[] = [
     short: 'Streifenfreie Fenster innen und aussen – inklusive Rahmen, Falze und auf Wunsch Storen.',
     image: 'fenster',
     imageAlt: 'Fenstertür nach der Fensterreinigung in Horgen, davor Putzeimer und Fensterabzieher von Klar und Rein',
-    metaTitle: 'Fensterreinigung Adliswil – streifenfrei, innen & aussen | Klar und Rein',
+    metaTitle: 'Fensterreinigung Adliswil – streifenfrei | Klar und Rein',
     metaDescription:
       'Fensterreinigung in Adliswil und Umgebung: Glas, Rahmen, Falze und Storen, innen und aussen. Für Wohnungen, Häuser, Büros und Läden. Kostenlose Offerte.',
     h1: 'Fensterreinigung in Adliswil',
@@ -270,9 +270,9 @@ export const services: Service[] = [
     short: 'Regelmässige Reinigung nach festem Plan – für Firmen, Praxen und Liegenschaften.',
     image: 'unterhalt',
     imageAlt: 'Gereinigter Eingangsbereich mit Parkettboden und Einbauschrank nach der Unterhaltsreinigung durch Klar und Rein',
-    metaTitle: 'Unterhaltsreinigung Adliswil – regelmässig nach Plan | Klar und Rein',
+    metaTitle: 'Unterhaltsreinigung Adliswil – nach Plan | Klar und Rein',
     metaDescription:
-      'Unterhaltsreinigung in Adliswil und im Kanton Zürich: regelmässige Reinigung von Büros, Praxen, Geschäften und Liegenschaften nach festem Plan. Offerte anfragen.',
+      'Unterhaltsreinigung in Adliswil und im Kanton Zürich: Büros, Praxen, Geschäfte und Liegenschaften regelmässig nach festem Plan. Offerte anfragen.',
     h1: 'Unterhaltsreinigung in Adliswil',
     lead: 'Immer sauber, ohne dass Sie daran denken müssen: Wir reinigen Ihre Räume regelmässig nach einem festen, gemeinsam vereinbarten Plan.',
     intro: [
@@ -308,7 +308,7 @@ export const services: Service[] = [
     short: 'Ein sauberes Treppenhaus hinterlässt einen positiven Eindruck. Böden, Geländer und Eingangsbereiche werden zuverlässig gereinigt.',
     image: 'treppenhaus',
     imageAlt: 'Helles, sauberes Treppenhaus mit Geländer',
-    metaTitle: 'Treppenhausreinigung Adliswil für Liegenschaften | Klar und Rein',
+    metaTitle: 'Treppenhausreinigung Adliswil & Umgebung | Klar und Rein',
     metaDescription:
       'Treppenhausreinigung für Mehrfamilienhäuser, Verwaltungen und Eigentümergemeinschaften in Adliswil und Umgebung. Regelmässig und zuverlässig.',
     h1: 'Treppenhausreinigung in Adliswil',
@@ -346,9 +346,9 @@ export const services: Service[] = [
     short: 'Rundum gepflegte Liegenschaften – vom Treppenhaus über Keller und Lichtschächte bis zur Umgebung.',
     image: 'hauswartung',
     imageAlt: 'Hauswart pflegt den Rasen vor einem Wohnhaus',
-    metaTitle: 'Hauswartung Adliswil – Treppenhaus, Umgebung, Lichtschächte | Klar und Rein',
+    metaTitle: 'Hauswartung Adliswil – Treppenhaus & Umgebung | Klar und Rein',
     metaDescription:
-      'Hauswartung in Adliswil und Umgebung für Verwaltungen, STWEG und Vermieter: Treppenhausreinigung, Umgebungspflege, Lichtschachtreinigung und Kontrollgänge aus einer Hand.',
+      'Hauswartung in Adliswil für Verwaltungen, STWEG und Vermieter: Treppenhaus, Umgebungspflege, Lichtschächte und Kontrollgänge aus einer Hand.',
     h1: 'Hauswartung in Adliswil',
     lead: 'Eine Ansprechperson für Ihre Liegenschaft: Wir kümmern uns um Sauberkeit, Umgebung und Kontrollgänge – zuverlässig und im vereinbarten Rhythmus.',
     intro: [
@@ -384,7 +384,7 @@ export const services: Service[] = [
     short: 'Reinigung nach Bauarbeiten und Renovationen für einen einwandfreien Zustand.',
     image: 'bau',
     imageAlt: 'Reinigungsfachmann mit Drucksprüher nach Bauarbeiten',
-    metaTitle: 'Baureinigung Adliswil – nach Bau und Renovation | Klar und Rein',
+    metaTitle: 'Baureinigung Adliswil – nach Bau & Umbau | Klar und Rein',
     metaDescription:
       'Bau- und Bauendreinigung nach Neubau, Umbau oder Renovation in Adliswil und im Kanton Zürich. Staub, Farb- und Kleberreste weg – bezugsbereit.',
     h1: 'Baureinigung in Adliswil',
@@ -422,9 +422,9 @@ export const services: Service[] = [
     short: 'Terrassen, Plattenwege, Einfahrten und Garagen – wieder wie neu, ohne Moos und Algen.',
     image: 'hochdruck',
     imageAlt: 'Laubengang bei der Deckenreinigung mit Hochdruck – Hochdruckgerät und Schlauch von Klar und Rein',
-    metaTitle: 'Hochdruckreinigung Adliswil – Terrassen, Plätze, Einfahrten | Klar und Rein',
+    metaTitle: 'Hochdruckreinigung Adliswil – Terrassen & Wege | Klar und Rein',
     metaDescription:
-      'Hochdruckreinigung in Adliswil und im Kanton Zürich: Terrassen, Plattenwege, Einfahrten, Garagen und Balkone von Moos, Algen und Schmutz befreien. Offerte anfragen.',
+      'Hochdruckreinigung in Adliswil und Umgebung: Terrassen, Plattenwege, Einfahrten und Balkone von Moos, Algen und Schmutz befreien. Offerte anfragen.',
     h1: 'Hochdruckreinigung in Adliswil',
     lead: 'Moos, Algen und hartnäckiger Schmutz verschwinden: Wir reinigen Aussenflächen gründlich und schonend – passend zum jeweiligen Belag.',
     intro: [
@@ -460,9 +460,9 @@ export const services: Service[] = [
     short: 'Saubere Fassaden ohne Algen und Grünbelag – schonend gereinigt, passend zum Material.',
     image: 'fassade',
     imageAlt: 'Fachkraft reinigt eine Glasfassade',
-    metaTitle: 'Fassadenreinigung Adliswil – Algen & Schmutz entfernen | Klar und Rein',
+    metaTitle: 'Fassadenreinigung Adliswil – Algen entfernen | Klar und Rein',
     metaDescription:
-      'Fassadenreinigung in Adliswil und im Kanton Zürich: Algen, Grünbelag und Schmutz schonend entfernen – für Einfamilienhäuser, Mehrfamilienhäuser und Geschäftsliegenschaften.',
+      'Fassadenreinigung in Adliswil und im Kanton Zürich: Algen, Grünbelag und Schmutz schonend entfernen – für Ein- und Mehrfamilienhäuser.',
     h1: 'Fassadenreinigung in Adliswil',
     lead: 'Eine gepflegte Fassade wertet das ganze Gebäude auf. Wir entfernen Schmutz, Algen und Grünbelag – schonend und passend zum Material.',
     intro: [
