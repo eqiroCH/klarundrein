@@ -34,6 +34,14 @@ Alle Inhalte (Firmendaten, Leistungen, FAQ, Einzugsgebiet) stehen zentral in `sr
 - Das Hero-Video ist ein 12-Sekunden-Ausschnitt (720p, ca. 0.8 MB). Es lädt erst im Browser und nicht bei «Bewegung reduzieren» oder Datensparmodus, das Standbild `hero.webp` ist das LCP-Bild
 - Original-Logo: `design/logo-original.png`
 
+## Qualität (PageSpeed, 1.12.2026)
+
+- Mobil: Leistung 97, Barrierefreiheit 100, Best Practices 100, SEO 100 (CLS 0, LCP 1,7 s) – Start- und Leistungsseiten
+- Desktop: 100 / 100 / 100 / 100 (LCP 0,5 s)
+- Seitentitel ≤ 62, Beschreibungen ≤ 156 Zeichen; Kontrast überall ≥ 4,5:1 (weisse Schrift nur auf brand-600/700)
+- Poppins mit massgleicher Ersatzschrift (`Poppins Fallback`) und Preload von 400/600 → kein Layout-Shift
+- Rest (ca. 200 ms render-blockierendes CSS, ungenutztes JS von React) ist bei diesem Aufbau normal und kostet kaum Punkte
+
 ## Offene Punkte (vom Kunden bestätigen lassen)
 
 - [x] Impressum: Arxhend Hoxha, Geschäftsführer und Inhaber
