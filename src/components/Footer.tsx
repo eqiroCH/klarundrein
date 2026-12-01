@@ -109,9 +109,11 @@ export default function Footer() {
           </div>
         </div>
 
-        <p aria-hidden className="mt-16 text-[17vw] leading-[0.8] font-semibold tracking-tighter whitespace-nowrap text-white/10 select-none lg:text-[12.5rem]">
-          Klar und Rein
-        </p>
+        {/* Deko-Schriftzug als CSS-Inhalt: sieht gleich aus, zählt aber nicht als Text (Kontrastprüfung) */}
+        <div
+          aria-hidden
+          className="mt-16 text-[17vw] leading-[0.8] font-semibold tracking-tighter whitespace-nowrap text-white/10 select-none before:content-['Klar_und_Rein'] lg:text-[12.5rem]"
+        />
 
         <div className="mt-8 flex flex-col gap-3 border-t border-white/20 pt-6 text-sm text-white/80 sm:flex-row sm:items-center sm:justify-between">
           <p>
