@@ -76,7 +76,7 @@ Alle Inhalte (Firmendaten, Leistungen, FAQ, Einzugsgebiet) stehen zentral in `sr
 Entscheid: Die Seite bleibt auf **Netlify** (Team «mustafa-sagaaro», Free-Plan). Domain und E-Mail liegen im Infomaniak-Konto von Klar und Rein.
 
 - [x] Netlify: Domain klarundrein.ch (primär) + www (leitet weiter), Let's-Encrypt-Zertifikat aktiv
-- [x] Netlify-Formular «anfrage»: Mail-Benachrichtigung an info@klarundrein.ch (Esma muss den Bestätigungslink im Netlify-Mail einmal anklicken)
+- [x] Netlify-Formular «anfrage»: Mail-Benachrichtigung an info@klarundrein.ch, von Esma bestätigt (21.12.2026)
 - [x] Infomaniak: DNS-Server von dns-parking.com (Hostinger) auf ns11/ns12.infomaniak.ch umgestellt
 - [x] DNS-Zone: A @ 75.2.60.5, CNAME www → klarundrein.netlify.app, MX 5 mta-gw.infomaniak.ch, SPF `v=spf1 include:spf.infomaniak.ch -all`, DMARC `p=none` (wie vorher), autodiscover/autoconfig → infomaniak.com
 - [x] Weiterleitungen alter URLs (netlify.toml) geprüft: /datenschutzerklarung, /geschaftsbedingungen, /en/* → 301
