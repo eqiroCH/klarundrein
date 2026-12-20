@@ -71,13 +71,16 @@ Alle Inhalte (Firmendaten, Leistungen, FAQ, Einzugsgebiet) stehen zentral in `sr
 
 `design/bewertung/`: QR-Code und Bewertungskarte (85 × 55 mm, 3 mm Beschnitt, 300 dpi) für den Google-Bewertungslink https://g.page/r/CRP9dkwBEaVrEAI/review
 
-## Go-live (später)
+## Go-live (20.12.2026) – live auf https://klarundrein.ch
 
-Die Website läuft am Schluss **bei Klar und Rein**, nicht bei Eqiro: Domain, E-Mail und Hosting im Infomaniak-Konto der Kundin, Eqiro bekommt Zugang als eingeladener Benutzer. Netlify ist nur die Vorschau.
+Entscheid: Die Seite bleibt auf **Netlify** (Team «mustafa-sagaaro», Free-Plan). Domain und E-Mail liegen im Infomaniak-Konto von Klar und Rein.
 
-- [ ] Seite hosting-unabhängig machen: Netlify Forms ersetzen (Anfragen an info@klarundrein.ch), saubere URLs ohne Server-Konfiguration, Weiterleitungen aus `netlify.toml` als `.htaccess`, Datenschutz auf Infomaniak (Schweiz) anpassen
-- [ ] Hosting: Infomaniak Starter (gratis zur Domain, 10 MB, statisch) – Seite hat ca. 5 MB
-- [ ] Vor dem Umstellen der Nameserver (aktuell Hostinger) MX/SPF/DKIM in der Infomaniak-DNS-Zone prüfen
-- [ ] Deploy per GitHub Action (FTP) auf das Kunden-Hosting, eigener FTP-Benutzer für Eqiro
-- [ ] Google Search Console + Bing Webmaster Tools, Sitemap einreichen
-- [ ] Übergabe: Zugänge, Code als ZIP + schriftlich, dass er der Kundin gehört; Netlify-Projekt löschen
+- [x] Netlify: Domain klarundrein.ch (primär) + www (leitet weiter), Let's-Encrypt-Zertifikat aktiv
+- [x] Netlify-Formular «anfrage»: Mail-Benachrichtigung an info@klarundrein.ch (Esma muss den Bestätigungslink im Netlify-Mail einmal anklicken)
+- [x] Infomaniak: DNS-Server von dns-parking.com (Hostinger) auf ns11/ns12.infomaniak.ch umgestellt
+- [x] DNS-Zone: A @ 75.2.60.5, CNAME www → klarundrein.netlify.app, MX 5 mta-gw.infomaniak.ch, SPF `v=spf1 include:spf.infomaniak.ch -all`, DMARC `p=none` (wie vorher), autodiscover/autoconfig → infomaniak.com
+- [x] Weiterleitungen alter URLs (netlify.toml) geprüft: /datenschutzerklarung, /geschaftsbedingungen, /en/* → 301
+- [ ] DKIM: Selektor 20251013 steht im Infomaniak-Manager, wird aber nicht ausgeliefert → im Mail-Service aktivieren/neu erzeugen, danach DMARC ggf. verschärfen
+- [ ] Google Search Console (Domain-Property per DNS-TXT) + Sitemap, danach Bing Webmaster Tools (Import)
+- [ ] Esma: Mail-Test nach der Umstellung, Hostinger/alten Entwickler kündigen
+- Hinweis: Im Infomaniak-Manager hat das Bearbeiten eines alten Zonen-Eintrags einmal einen Serverfehler und einen Zonen-Reset ausgelöst – nach Änderungen immer mit `dig @ns11.infomaniak.ch` prüfen
