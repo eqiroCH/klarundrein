@@ -81,6 +81,7 @@ Entscheid: Die Seite bleibt auf **Netlify** (Team «mustafa-sagaaro», Free-Plan
 - [x] DNS-Zone: A @ 75.2.60.5, CNAME www → klarundrein.netlify.app, MX 5 mta-gw.infomaniak.ch, SPF `v=spf1 include:spf.infomaniak.ch -all`, DMARC `p=none` (wie vorher), autodiscover/autoconfig → infomaniak.com
 - [x] Weiterleitungen alter URLs (netlify.toml) geprüft: /datenschutzerklarung, /geschaftsbedingungen, /en/* → 301
 - [ ] DKIM: Selektor 20251013 steht im Infomaniak-Manager, wird aber nicht ausgeliefert → im Mail-Service aktivieren/neu erzeugen, danach DMARC ggf. verschärfen
-- [ ] Google Search Console (Domain-Property per DNS-TXT) + Sitemap, danach Bing Webmaster Tools (Import)
+- [x] Google Search Console (20.12.2026): Domain-Property `klarundrein.ch` im Google-Konto von Lion, bestätigt per DNS-TXT (`google-site-verification=…` bei Infomaniak – nicht löschen), Sitemap eingereicht, Startseite zur Neu-Indexierung angemeldet
+- [ ] Bing Webmaster Tools: Import aus der Search Console; Esma ggf. als Nutzerin in der Search Console hinzufügen
 - [ ] Esma: Mail-Test nach der Umstellung, Hostinger/alten Entwickler kündigen
 - Hinweis: Im Infomaniak-Manager hat das Bearbeiten eines alten Zonen-Eintrags einmal einen Serverfehler und einen Zonen-Reset ausgelöst – nach Änderungen immer mit `dig @ns11.infomaniak.ch` prüfen
