@@ -5,6 +5,13 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# Netlify-Adresse auf die echte Domain umleiten, damit Google nur klarundrein.ch kennt
+[[redirects]]
+  from = "https://klarundrein.netlify.app/*"
+  to = "https://klarundrein.ch/:splat"
+  status = 301
+  force = true
+
 # Alte URLs der bisherigen Hostinger-Seite sauber weiterleiten (Google kennt sie evtl. schon)
 [[redirects]]
   from = "/datenschutzerklarung"
